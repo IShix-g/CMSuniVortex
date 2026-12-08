@@ -1,5 +1,5 @@
 
-![Unity](https://img.shields.io/badge/Unity-2022.3%2B-black)
+![Unity](https://img.shields.io/badge/Unity-6000.0%2B-black)
 
 # CMSuniVortex
 CMSのデータを簡単に`ScriptableObject`にインポートできるプラグイン
@@ -549,7 +549,7 @@ echo json_encode( $model );
 
 ### [テスト3] Json
 
-[UnityWebRequest](https://docs.unity3d.com/ja/2022.3/ScriptReference/Networking.UnityWebRequest.html)でサーバーから取得したJsonを変換して表示。
+[UnityWebRequest](https://docs.unity3d.com/ja/6000.0/ScriptReference/Networking.UnityWebRequest.html)でサーバーから取得したJsonを変換して表示。
 
 #### メリット
 - WEBとアプリで兼用できる

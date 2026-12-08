@@ -124,7 +124,7 @@ namespace CMSuniVortex
             rootUrl = rootUrl.TrimStart('/').Trim();
             var imagePath = action.ImagePath.TrimStart('/').Trim();
             var url = Path.Combine(rootUrl, imagePath);
-            using var request = UnityWebRequestTexture.GetTexture(url, true);
+            using var request = UnityWebRequestTexture.GetTexture(url, nonReadable: false);
             await request.SendWebRequest();
 
             if (request.result == UnityWebRequest.Result.Success)
