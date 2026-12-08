@@ -90,6 +90,7 @@ namespace {namespaceName}
                     
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Excel;
@@ -98,6 +99,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}ExcelCuv{localize}Client : ExcelCuv{localize}Client<{className}, {className}ExcelCuvModelList> {{}}
 }}");
                 }
@@ -126,6 +128,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Excel;
@@ -134,6 +137,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}ExcelCuvOutput : ExcelCuvOutput<{className}, {className}ExcelCuvModelList, {className}ExcelCuvReference> {{}}
 }}");
                 }
@@ -146,6 +150,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Excel;
@@ -154,6 +159,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}ExcelCuvAddressable{localize}Client : ExcelCuvAddressable{localize}Client<{className}, {className}ExcelCuvModelList> {{}}
 }}");
                 }
@@ -182,6 +188,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Excel;
@@ -190,6 +197,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}ExcelCuvAddressableOutput : ExcelCuvAddressableOutput<{className}, {className}ExcelCuvModelList, {className}ExcelCuvAddressableReference> {{}}
 }}");
                 }
