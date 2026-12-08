@@ -90,6 +90,7 @@ namespace {namespaceName}
                     
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.GoogleSheet;
@@ -98,6 +99,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CustomGoogleSheetCuv{localize}Client : CustomGoogleSheetCuv{localize}Client<{className}, {className}CustomGoogleSheetCuvModelList> {{}}
 }}");
                 }
@@ -126,6 +128,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.GoogleSheet;
@@ -134,6 +137,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CustomGoogleSheetCuvOutput : CustomGoogleSheetCuvOutput<{className}, {className}CustomGoogleSheetCuvModelList, {className}CustomGoogleSheetCuvReference> {{}}
 }}");
                 }
@@ -146,6 +150,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.GoogleSheet;
@@ -154,6 +159,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CustomGoogleSheetCuvAddressable{localize}Client : CustomGoogleSheetCuvAddressable{localize}Client<{className}, {className}CustomGoogleSheetCuvModelList> {{}}
 }}");
                 }
@@ -182,6 +188,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.GoogleSheet;
@@ -190,6 +197,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CustomGoogleSheetCuvAddressableOutput : CustomGoogleSheetCuvAddressableOutput<{className}, {className}CustomGoogleSheetCuvModelList, {className}CustomGoogleSheetCuvAddressableReference> {{}}
 }}");
                 }

@@ -1,4 +1,5 @@
 
+using System;
 using System.IO;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,6 +11,7 @@ using UnityEditor;
 
 namespace CMSuniVortex.GoogleSheet
 {
+    [Serializable]
     public class GoogleSheetCuvOutput : IGoogleSheetCuvOutput<GoogleSheetModel, GoogleSheetCuvModelList, GoogleSheetCuvReference>
     {
         [SerializeField, CuvReadOnly] GoogleSheetCuvReference[] _references;

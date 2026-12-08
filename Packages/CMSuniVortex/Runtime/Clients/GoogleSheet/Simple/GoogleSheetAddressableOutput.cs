@@ -1,4 +1,5 @@
 #if ENABLE_ADDRESSABLES
+using System;
 using System.IO;
 using System.Linq;
 using System.Collections.Generic;
@@ -12,6 +13,7 @@ using UnityEditor;
 
 namespace CMSuniVortex.GoogleSheet
 {
+    [Serializable]
     public sealed class GoogleSheetAddressableOutput : CuvAddressableOutput<GoogleSheetModel, GoogleSheetCuvModelList, GoogleSheetCuvAddressableReference>
     {
         [SerializeField, CuvReadOnly] GoogleSheetCuvAddressableReference[] _references;

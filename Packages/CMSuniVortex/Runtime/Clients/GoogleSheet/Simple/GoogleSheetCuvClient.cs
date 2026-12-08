@@ -14,6 +14,7 @@ using Google.Apis.Sheets.v4;
 
 namespace CMSuniVortex.GoogleSheet
 {
+    [Serializable]
     public class GoogleSheetCuvClient : GoogleSheetCuvClientBase<GoogleSheetModel, GoogleSheetCuvModelList>, ICuvLocalizedClient
     {
         [SerializeField, Tooltip("You can change the Key name that must be set in GoogleSheet.")] string _keyName = "Key";

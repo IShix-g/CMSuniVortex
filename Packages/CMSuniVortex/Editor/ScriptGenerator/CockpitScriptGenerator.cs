@@ -102,6 +102,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                     $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Cockpit;
@@ -111,6 +112,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CockpitCuv{localize}Client : CockpitCuv{localize}Client<{className}, {className}CockpitCuvModelList>
     {{
         protected override JsonConverter<{className}> CreateConverter()
@@ -143,6 +145,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Cockpit;
@@ -151,6 +154,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CockpitCuvOutput : CockpitCuvOutput<{className}, {className}CockpitCuvModelList, {className}CockpitCuvReference> {{}}
 }}");
                 }
@@ -163,6 +167,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Cockpit;
@@ -172,6 +177,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CockpitCuvAddressable{localize}Client : CockpitCuvAddressable{localize}Client<{className}, {className}CockpitCuvModelList>
     {{
         protected override JsonConverter<{className}> CreateConverter()
@@ -204,6 +210,7 @@ namespace {namespaceName}
                 {
                     yield return (classPath,
                         $@"
+using System;
 using System.ComponentModel;
 using CMSuniVortex;
 using CMSuniVortex.Cockpit;
@@ -212,6 +219,7 @@ namespace {namespaceName}
 {{
     // [CuvIgnore] // Enabling this attribute will exclude it from the Client drop-down.
     // [DisplayName(""YourCustomName"")] // Enabling this attribute changes the name on the client drop-down.
+    [Serializable]
     public sealed class {className}CockpitCuvAddressableOutput : CockpitCuvAddressableOutput<{className}, {className}CockpitCuvModelList, {className}CockpitCuvAddressableReference> {{}}
 }}");
                 }
